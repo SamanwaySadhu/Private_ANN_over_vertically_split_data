@@ -1,0 +1,10 @@
+[panther_shared_sift_N1000000_m4_u12] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=12 B=12 k'=1000
+[accuracy] 1000 queries in 0.6s recall@10 = 0.8958
+[panther_shared_sift_N1000000_m4_u16] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=16 B=16 k'=1000
+[accuracy] 1000 queries in 0.8s recall@10 = 0.9306
+[panther_shared_sift_N1000000_m4_u20] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=20 B=20 k'=1000
+[accuracy] 1000 queries in 0.9s recall@10 = 0.9530
+[panther_shared_sift_N1000000_m4_u24] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=24 B=24 k'=1000
+[accuracy] 1000 queries in 1.2s recall@10 = 0.9655
+[panther_shared_sift_N1000000_m4_u32] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=32 B=32 k'=1000
+[accuracy] 1000 queries in 1.6s recall@10 = 0.9771

@@ -66,6 +66,8 @@ class PGC:
         self.ld = bits(prm.d * 255 * 255 + 1) + 1          # distance bits
         self.lid = bits(prm.N + 1)
         self.lpos = bits(prm.t)
+        n1 = math.ceil(math.sqrt(prm.t))
+        self.sel_el = prm.u * (n1 + math.ceil(prm.t / n1))   # shared one-hot selector elements output by approx_topk ("shared" mode)
 
     def io(self, in_el, out_shared):
         l, n = self.l, self.n
@@ -80,7 +82,10 @@ class PGC:
             b = math.ceil(p.t / p.kprime)
             mins = (p.t - p.kprime) * self.cas(self.lpos)    # every non-winning element costs one compare-min
             net = topk_network_comparators(p.kprime, p.u) * self.cas(self.lpos)
-            return mins + net
+            dec = 0
+            if p.mode == "shared":      # position -> row / column one-hot selectors (5-bit digits: ~lpos ANDs per output element)
+                dec = p.u * (self.sel_el // p.u) * self.lpos
+            return mins + net + dec
         if name == "exact_topk":
             n_in = p.B * self.srv.mc
             return topk_network_comparators(n_in, p.k) * self.cas(self.lid)

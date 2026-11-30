@@ -1,0 +1,6 @@
+[gist_N1000000_m4_E32_pub] N=1000000 d=960 m=4 M=8 E=32 Tb=64
+[server] built in 104.3s  {'hnsw_build': 35.23736000061035, 'graph_import': 5.004124164581299, 'flatten_tables': 51.417959451675415, 'server_total': 96.24334192276001}  U=267045 layers=8
+[accuracy] 1000 queries in 32.4s
+[accuracy] {'recall_secure_vs_float_gt': 0.4479, 'recall_secure_vs_quantized_gt': 0.4505, 'recall_exact_greedy_hnsw_vs_float_gt': 0.4513, 'recall_hnswlib_vs_quantized_gt': 0.4534, 'frac_queries_recall1': 0.046, 'min_recall': 0.0, 'lsh_failure_rate': 0.7085, 'lsh_empty_rate': 0.0, 'bucket_cap_loss': 0.6397}
+[secure] 32 queries, wall 2303.4s, identical to plain emulation: 32/32
+wrote results/gist_N1000000_m4_E32_pub.json

@@ -106,7 +106,11 @@ def evaluate(res, he, gc, cfg):
             "gc_evaluate": ands / G["eval_rate"](C), "ot_receive": ot_bits / m / G["ot_per_s"] / C}
     fus_d = (ct_t + ct_p) * sD["fusion"] / C                  # fusion work happens at client 1 only
     fus_p = pairs * (2 * s2["fusion"] + s1["fusion"]) / C
-    t_cl = dict(t_c1, pir_query_encrypt=0.0, gc_evaluate=0.0,
+    if sh.get("shared"):          # every client encrypts its share of the selectors (one PIR1 ct + one PIR2 ct), nobody else does
+        t_c1["pir_query_encrypt"] = (s1["enc"] + s2["enc"]) / C
+        t_expand += m * (s1["add"] + s2["add"])
+        t_srv["pir_expand"] = t_expand / S
+    t_cl = dict(t_c1, pir_query_encrypt=(t_c1["pir_query_encrypt"] if sh.get("shared") else 0.0), gc_evaluate=0.0,
                 threshold_decrypt_dist=t_c1["threshold_decrypt_dist"] - fus_d,
                 threshold_decrypt_pir=t_c1["threshold_decrypt_pir"] - fus_p)
     on_srv, on_c1 = sum(t_srv.values()), sum(t_c1.values())

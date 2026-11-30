@@ -1,0 +1,5 @@
+[panther_shared_sift_N1000000_m8_u12] N=1000000 d=128 parties=9 (server+8 clients) t=1000 u=12 B=12 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 12, 'B': 12, 'kprime': 1000, 'bucket_items': 1000, 'W': 132, 'mode': 'shared', 'cluster_min': 524, 'cluster_max': 1500, 'moved': 17941, 'db_words': 198000000} build 71.2s
+[accuracy] 1000 queries in 0.6s recall@10 = 0.8958
+[secure] 8 queries, wall 0.2s, identical to plain emulation: 8/8
+wrote panther/results/panther_shared_sift_N1000000_m8_u12.json

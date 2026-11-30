@@ -55,6 +55,10 @@ def exact_topk(dist, ids, k):
     return ids[o]
 
 
+def _pts(srv, q, ids):
+    return srv.nrm[ids] + int(q @ q) - 2 * (srv.X[ids] @ q), ids
+
+
 def plain_search(srv, q, seed):
     prm = srv.prm
     rng = np.random.default_rng(seed)
@@ -62,6 +66,8 @@ def plain_search(srv, q, seed):
     perm = shuffle(srv, rng)
     dist = srv.Cn[perm] + int(q @ q) - 2 * (srv.C[perm] @ q)
     sel = bin_min_topk(dist, prm)
+    if prm.mode == "shared":                    # exactly the u selected clusters are retrieved (no batch-code extras)
+        return [int(x) for x in exact_topk(*_pts(srv, q, srv.cluster[perm[sel]].reshape(-1)), prm.k) if x != 0]
     pos, failed = cuckoo_plan(srv, sel, rng)
     ids = srv.cluster[perm[pos]].reshape(-1)
     dp = srv.nrm[ids] + int(q @ q) - 2 * (srv.X[ids] @ q)

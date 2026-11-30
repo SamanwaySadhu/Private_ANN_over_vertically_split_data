@@ -1,0 +1,15 @@
+[panther_gist_N1000000_m4_u4] N=1000000 d=960 parties=5 (server+4 clients) t=1000 u=4 B=6 k'=400
+[server] {'t': 1000, 'mc': 1500, 'u': 4, 'B': 6, 'kprime': 400, 'bucket_items': 522, 'W': 964, 'mode': 'reveal', 'cluster_min': 475, 'cluster_max': 1500, 'moved': 62208, 'db_words': 1446000000} build 267.7s
+[accuracy] 1000 queries in 2.9s recall@10 = 0.4858
+[panther_gist_N1000000_m4_u8] N=1000000 d=960 parties=5 (server+4 clients) t=1000 u=8 B=12 k'=800
+[server] {'t': 1000, 'mc': 1500, 'u': 8, 'B': 12, 'kprime': 800, 'bucket_items': 278, 'W': 964, 'mode': 'reveal', 'cluster_min': 475, 'cluster_max': 1500, 'moved': 62208, 'db_words': 1446000000} build 267.2s
+[accuracy] 1000 queries in 5.4s recall@10 = 0.6379
+[panther_gist_N1000000_m4_u12] N=1000000 d=960 parties=5 (server+4 clients) t=1000 u=12 B=18 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 12, 'B': 18, 'kprime': 1000, 'bucket_items': 186, 'W': 964, 'mode': 'reveal', 'cluster_min': 475, 'cluster_max': 1500, 'moved': 62208, 'db_words': 1446000000} build 267.4s
+[accuracy] 1000 queries in 7.6s recall@10 = 0.7211
+[panther_gist_N1000000_m4_u16] N=1000000 d=960 parties=5 (server+4 clients) t=1000 u=16 B=24 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 16, 'B': 24, 'kprime': 1000, 'bucket_items': 151, 'W': 964, 'mode': 'reveal', 'cluster_min': 475, 'cluster_max': 1500, 'moved': 62208, 'db_words': 1446000000} build 267.0s
+[accuracy] 1000 queries in 9.8s recall@10 = 0.7725
+[panther_gist_N1000000_m4_u24] N=1000000 d=960 parties=5 (server+4 clients) t=1000 u=24 B=36 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 24, 'B': 36, 'kprime': 1000, 'bucket_items': 99, 'W': 964, 'mode': 'reveal', 'cluster_min': 475, 'cluster_max': 1500, 'moved': 62208, 'db_words': 1446000000} build 267.5s
+[accuracy] 1000 queries in 14.2s recall@10 = 0.8321

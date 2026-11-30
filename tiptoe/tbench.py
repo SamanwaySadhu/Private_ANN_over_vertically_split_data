@@ -21,6 +21,7 @@ from datasets import load, exact_knn
 from tserver import TParams, TServer
 from tproto import plain_search
 from tengine import run_query
+from tmpc import run_query_mpc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 G = {}
@@ -42,7 +43,7 @@ def _acc_worker(qi):
 
 
 def _perf_worker(qi):
-    res, mt, wall = run_query(G["srv"], G["D"]["Q"][qi], 1000 + qi)
+    res, mt, wall = (run_query_mpc if G["mode"] == "gmw" else run_query)(G["srv"], G["D"]["Q"][qi], 1000 + qi)
     return qi, res, wall, pack(mt)
 
 
@@ -80,20 +81,21 @@ def main():
     ap.add_argument("--sweep_bits", default="", help="comma list: print recall for each precision and exit")
     ap.add_argument("--workers", type=int, default=min(16, os.cpu_count() or 1))
     ap.add_argument("--tag", default="")
+    ap.add_argument("--mode", default="gc", choices=["gc", "gmw"], help="gc: server garbles, client 1 evaluates; gmw: symmetric GMW among the m clients (no designated evaluator)")
     ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
     D = load_any(a.dataset, a.N, a.nq, a.k, a.seed, a.d)
     bs = [int(x) for x in a.sweep_bits.split(",")] if a.sweep_bits else [a.bits]
     for bt in bs:
-        tag = a.tag or f"tiptoe_{a.dataset}_N{a.N}_m{a.m}_b{bt}"
+        tag = a.tag or f"tiptoe{'mpc' if a.mode == 'gmw' else ''}_{a.dataset}_N{a.N}_m{a.m}_b{bt}"
         prm = TParams(N=D["N"], d=D["d"], m=a.m, k=a.k, C=a.C, bits=bt, dup=a.dup, cap=a.cap, seed=a.seed, drop_low=not a.no_drop_low)
-        out = {"args": dict(vars(a), N=D["N"], d=D["d"], bits=bt, C=prm.C), "tag": tag, "protocol": "tiptoe"}
+        out = {"args": dict(vars(a), N=D["N"], d=D["d"], bits=bt, C=prm.C), "tag": tag, "protocol": "tiptoe" + ("-gmw" if a.mode == "gmw" else "")}
         print(f"[{tag}] N={D['N']} d={D['d']} server + {a.m} clients, C={prm.C} clusters, {bt}-bit embeddings, p=2^{prm.lt}", flush=True)
         srv = TServer(D["X"], prm)
         info = srv.size_info()
         print(f"[server] {info} build {srv.t['total']:.1f}s", flush=True)
         out["server_build"] = dict(times=srv.t, sizes=info)
-        G.update(srv=srv, D=D)
+        G.update(srv=srv, D=D, mode=a.mode)
         t0 = time.time()
         accres = dict(pmap(_acc_worker, range(len(D["Q"])), a.workers, 4))
         r = [recall(accres[i], D["gt_f"][i], a.k) for i in range(len(D["Q"]))]

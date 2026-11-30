@@ -29,7 +29,7 @@ import _path  # noqa: F401
 from tgc import TGC
 import tproto as tp
 
-OFFLINE_CATS = {"gc_tables", "token_up", "token_down"}
+OFFLINE_CATS = {"gc_tables", "token_up", "token_down", "mpc_triple", "mpc_b2a_rot"}
 
 
 class TMeter:
@@ -105,6 +105,13 @@ class TSecure:
                 mt.send("gc_labels", j, 1, per_client * 16)
         mt.send("gc_out", 0, 1, n_open_out * 4)
         mt.flights("gc", 4)
+
+    def finish_output(self):
+        """GC variant: the k ids are opened to client 1, which forwards them"""
+        for i in range(2, self.m + 1):
+            self.mt.send("output", 1, i, self.prm.k * 4)
+        self.mt.flights("output", 1)
+        self.learned[1].append(("top-k ids", self.prm.k))
 
     # ---- the protocol --------------------------------------------------------------------------------------
     def search(self, q):
@@ -202,10 +209,7 @@ class TSecure:
         top = tp.topk_rows(score, prm.k)
         res_ids = ids[top]
         self.meter_gc("rank_topk", prm.k)
-        for i in range(2, m + 1):
-            mt.send("output", 1, i, prm.k * 4)
-        mt.flights("output", 1)
-        self.learned[1].append(("top-k ids", prm.k))
+        self.finish_output()
         mt.cnt["cluster_fill"] += int((srv.ids[cstar] > 0).sum())
         return [int(x) for x in res_ids if x != 0]
 

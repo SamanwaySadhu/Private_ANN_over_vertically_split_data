@@ -79,12 +79,14 @@ def main():
     ap.add_argument("--workers", type=int, default=min(16, os.cpu_count() or 1))
     ap.add_argument("--tag", default="")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--mode", default="reveal", choices=["reveal", "shared"],
+                    help="reveal: positions opened to client 1 + cuckoo batch PIR; shared: positions stay secret-shared (selectors from shares)")
     a = ap.parse_args()
     D = load_any(a.dataset, a.N, a.nq, a.k, a.seed, a.d)
     us = [int(x) for x in a.sweep_u.split(",")] if a.sweep_u else [a.u]
     for u in us:
-        tag = a.tag or f"panther_{a.dataset}_N{a.N}_m{a.m}_u{u}"
-        prm = PParams(N=D["N"], d=D["d"], m=a.m, k=a.k, t=a.t, u=u, cap=a.cap, seed=a.seed)
+        tag = a.tag or f"panther{'_shared' if a.mode == 'shared' else ''}_{a.dataset}_N{a.N}_m{a.m}_u{u}"
+        prm = PParams(N=D["N"], d=D["d"], m=a.m, k=a.k, t=a.t, u=u, cap=a.cap, seed=a.seed, mode=a.mode)
         out = {"args": dict(vars(a), N=D["N"], d=D["d"], u=u, t=prm.t), "tag": tag, "protocol": "panther"}
         print(f"[{tag}] N={D['N']} d={D['d']} parties={prm.n} (server+{a.m} clients) t={prm.t} u={u} B={prm.B} k'={prm.kprime}", flush=True)
         srv = PServer(D["X"], prm)

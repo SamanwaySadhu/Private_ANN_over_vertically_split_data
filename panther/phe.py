@@ -26,8 +26,11 @@ def ct_bytes(par, logq=None):
 def pir_shape(srv):
     """Per-bucket PIR geometry of the shuffled, cuckoo-encoded database."""
     prm = srv.prm
-    _, content = srv.buckets()
-    Rb = max(len(c) for c in content)                       # items (clusters) per bucket
+    if prm.mode == "shared":                                # no batch code: u PIR queries, each over all t shuffled clusters
+        Rb = prm.t
+    else:
+        _, content = srv.buckets()
+        Rb = max(len(c) for c in content)                   # items (clusters) per bucket
     P = math.ceil(srv.mc * srv.W / PIR1["N"])               # plaintext polynomials per cluster (one word per coefficient)
     n1 = math.ceil(math.sqrt(Rb))
     n2 = math.ceil(Rb / n1)

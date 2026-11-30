@@ -30,6 +30,7 @@ class PParams:
     iters: int = 10
     delta: float = 0.01       # ApproxTopK bin parameter: k' = u / delta bins (capped at t)
     seed: int = 0
+    mode: str = "reveal"      # "reveal": positions opened to client 1 + cuckoo batch PIR (paper); "shared": positions stay secret-shared
 
     def __post_init__(self):
         if self.t <= 0:
@@ -44,8 +45,8 @@ class PParams:
         return np.array_split(np.arange(self.d), self.m)
 
     @property
-    def B(self):          # buckets of the batch code
-        return int(math.ceil(1.5 * self.u))
+    def B(self):          # buckets of the batch code ("shared": u independent PIR queries over the whole shuffled database)
+        return self.u if self.mode == "shared" else int(math.ceil(1.5 * self.u))
 
     @property
     def kprime(self):
@@ -142,6 +143,7 @@ class PServer:
     def size_info(self):
         p = self.prm
         _, content = self.buckets()
-        return dict(t=p.t, mc=self.mc, u=p.u, B=p.B, kprime=p.kprime, bucket_items=max(len(c) for c in content), W=self.W,
+        bi = p.t if p.mode == "shared" else max(len(c) for c in content)
+        return dict(t=p.t, mc=self.mc, u=p.u, B=p.B, kprime=p.kprime, bucket_items=bi, W=self.W, mode=p.mode,
                     cluster_min=int(self.sizes.min()), cluster_max=int(self.sizes.max()), moved=int(self.moved),
                     db_words=int(p.t * self.mc * self.W))

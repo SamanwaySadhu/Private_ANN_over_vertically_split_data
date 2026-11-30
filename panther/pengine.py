@@ -114,7 +114,7 @@ class PSecure:
         blocks = prm.blocks
         rng = np.random.default_rng(self.seed)                  # same per-query randomness as pproto.plain_search
         q = q.astype(np.int64)
-        shp = dict(self.pir, d=d, t=t, mc=mc, W=W, m=m, dist_cts_t=-(-t // DIST["N"]),
+        shp = dict(self.pir, shared=int(prm.mode == "shared"), d=d, t=t, mc=mc, W=W, m=m, dist_cts_t=-(-t // DIST["N"]),
                    dist_cts_pts=-(-(B * mc) // DIST["N"]))
         mt.shape = shp
         ctd = ct_bytes(DIST)
@@ -151,15 +151,35 @@ class PSecure:
         def f_approx(D):
             sel = pp.bin_min_topk(D, prm)
             return [sel], []
-        (sel,), _ = self.run_gc("approx_topk", [Dc], f_approx, 0, prm.u)
-        self.learned[1].append(("shuffled positions of the u closest clusters", len(sel)))
-
-        # 4. client 1 plans the batch-PIR queries (cuckoo), sends B encrypted selectors (one per PIR dimension) to the server
-        pos, failed = pp.cuckoo_plan(srv, sel, rng)
-        assert len(set(pos.tolist())) == B
-        mt.cnt["cuckoo_failed"] += failed
-        mt.send("pir_query", 1, 0, B * (ct_bytes(PIR1) + ct_bytes(PIR2)))
-        mt.flights("pir_query", 1)
+        if prm.mode == "shared":
+            # 3'. same GC, but the u selected shuffled positions are NOT opened: the circuit outputs, for every selected position,
+            #     its row one-hot (n1) and column one-hot (n2) as additive shares among all n parties (all-party output masks).
+            n1, n2 = self.pir["n1"], self.pir["n2"]
+            def f_sel(D):
+                s = pp.bin_min_topk(D, prm)
+                oh = np.zeros((prm.u, n1 + n2), np.int64)
+                oh[np.arange(prm.u), s // n2] = 1
+                oh[np.arange(prm.u), n1 + s % n2] = 1
+                return [], [oh.reshape(-1)]
+            _, (SEL,) = self.run_gc("approx_topk", [Dc], f_sel, prm.u * (n1 + n2), 0)
+            # 4'. every client encrypts ITS share of all selector vectors (coefficient-packed: one PIR1-parameter ct for the u row
+            #     selectors, one PIR2-parameter ct for the u column selectors), the server adds its own share in the clear and
+            #     sums the m ciphertexts: Enc(selector) under the joint key. Nobody ever sees a position or a cluster index.
+            for i in range(1, n):
+                mt.send("pir_query", i, 0, ct_bytes(PIR1) + ct_bytes(PIR2))
+            mt.flights("pir_query", 1)
+            oh = np.mod(c.reveal(SEL), P).reshape(prm.u, n1 + n2)       # ideal PIR functionality consumes the (summed) selector
+            pos = oh[:, :n1].argmax(1) * n2 + oh[:, n1:].argmax(1)
+            assert len(set(pos.tolist())) == B
+        else:
+            (sel,), _ = self.run_gc("approx_topk", [Dc], f_approx, 0, prm.u)
+            self.learned[1].append(("shuffled positions of the u closest clusters", len(sel)))
+            # 4. client 1 plans the batch-PIR queries (cuckoo), sends B encrypted selectors (one per PIR dimension) to the server
+            pos, failed = pp.cuckoo_plan(srv, sel, rng)
+            assert len(set(pos.tolist())) == B
+            mt.cnt["cuckoo_failed"] += failed
+            mt.send("pir_query", 1, 0, B * (ct_bytes(PIR1) + ct_bytes(PIR2)))
+            mt.flights("pir_query", 1)
 
         # 5. PIR to secret shares (PI_PIR2A): the PIR output (data + server mask) is threshold-decrypted to client 1 (two layers)
         ids = srv.cluster[perm[pos]]                              # (B, mc), ids of the retrieved clusters (0 = padding)

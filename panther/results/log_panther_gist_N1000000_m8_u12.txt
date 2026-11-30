@@ -1,0 +1,5 @@
+[panther_gist_N1000000_m8_u12] N=1000000 d=960 parties=9 (server+8 clients) t=1000 u=12 B=18 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 12, 'B': 18, 'kprime': 1000, 'bucket_items': 186, 'W': 964, 'mode': 'reveal', 'cluster_min': 475, 'cluster_max': 1500, 'moved': 62208, 'db_words': 1446000000} build 265.3s
+[accuracy] 1000 queries in 7.7s recall@10 = 0.7211
+[secure] 8 queries, wall 2.7s, identical to plain emulation: 8/8
+wrote panther/results/panther_gist_N1000000_m8_u12.json
