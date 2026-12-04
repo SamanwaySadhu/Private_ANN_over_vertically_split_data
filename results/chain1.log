@@ -1,0 +1,99 @@
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset mnist --N 60000 --nq 1000 --nperf 32 --m 4 --M 8 --efc 100 --E 64 --s 6 --Tg 12 --mode pub --threads '' --tag mnist_N60000_m4_E64_pub
+[done] rc=0 66s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py mnist_N60000_m4_E64_pub
+[done] rc=0 4s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py mnist_N60000_m4_E64_pub
+[done] rc=0 1s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset mnist --N 60000 --nq 1000 --nperf 32 --m 4 --M 8 --efc 100 --E 128 --s 6 --Tg 12 --mode pub --threads '' --tag mnist_N60000_m4_E128_pub
+[done] rc=0 124s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py mnist_N60000_m4_E128_pub
+[done] rc=0 4s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py mnist_N60000_m4_E128_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset mnist --N 60000 --nq 1000 --nperf 32 --m 4 --M 16 --efc 200 --E 128 --s 6 --Tg 12 --mode pub --threads '' --tag mnist_N60000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 271s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py mnist_N60000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 4s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py mnist_N60000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --u 16 --nq 1000 --nperf 8 --mode reveal --tag panther_mnist_N60000_m4_u16
+[done] rc=0 9s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --sweep_u 16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --sweep_u 16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --sweep_u 16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --u 16 --nq 1000 --nperf 8 --mode shared --tag panther_shared_mnist_N60000_m4_u16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --sweep_u 16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --sweep_u 16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --sweep_u 16
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --u 32 --nq 1000 --nperf 8 --mode reveal --tag panther_mnist_N60000_m4_u32
+[done] rc=0 11s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --sweep_u 32
+[done] rc=0 10s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --sweep_u 32
+[done] rc=0 10s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --sweep_u 32
+[done] rc=0 10s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --u 32 --nq 1000 --nperf 8 --mode shared --tag panther_shared_mnist_N60000_m4_u32
+[done] rc=0 9s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --sweep_u 32
+[done] rc=0 10s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --sweep_u 32
+[done] rc=0 10s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --sweep_u 32
+[done] rc=0 10s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --C 61 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gc --tag tiptoe_mnist_N60000_m4_C61_dup0.5_b4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --C 61 --dup 0.5 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --C 61 --dup 0.5 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --C 61 --dup 0.5 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --C 61 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_mnist_N60000_m4_C61_dup0.5_b4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --C 61 --dup 0.5 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --C 61 --dup 0.5 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --C 61 --dup 0.5 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --C 30 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gc --tag tiptoe_mnist_N60000_m4_C30_dup0.5_b4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --C 30 --dup 0.5 --sweep_bits 4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --C 30 --dup 0.5 --sweep_bits 4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --C 30 --dup 0.5 --sweep_bits 4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --C 30 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_mnist_N60000_m4_C30_dup0.5_b4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --C 30 --dup 0.5 --sweep_bits 4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --C 30 --dup 0.5 --sweep_bits 4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --C 30 --dup 0.5 --sweep_bits 4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --C 122 --dup 0.2 --bits 4 --nq 1000 --nperf 8 --mode gc --tag tiptoe_mnist_N60000_m4_C122_dup0.2_b4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --C 122 --dup 0.2 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --C 122 --dup 0.2 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --C 122 --dup 0.2 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --C 122 --dup 0.2 --bits 4 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_mnist_N60000_m4_C122_dup0.2_b4
+[done] rc=0 7s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 20 --nq 1000 --C 122 --dup 0.2 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 50 --nq 1000 --C 122 --dup 0.2 --sweep_bits 4
+[done] rc=0 6s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset mnist --N 60000 --m 4 --k 100 --nq 1000 --C 122 --dup 0.2 --sweep_bits 4
+[done] rc=0 6s
+CHAIN1_DONE

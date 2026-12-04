@@ -1,0 +1,5 @@
+[panther_shared_bigann_N1000000_m4_u32] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=32 B=32 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 32, 'B': 32, 'kprime': 1000, 'bucket_items': 1000, 'W': 132, 'mode': 'shared', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 75.5s
+[accuracy] 1000 queries in 2.5s recall@10 = 0.9723
+[secure] 8 queries, wall 0.6s, identical to plain emulation: 8/8
+wrote panther/results/panther_shared_bigann_N1000000_m4_u32.json

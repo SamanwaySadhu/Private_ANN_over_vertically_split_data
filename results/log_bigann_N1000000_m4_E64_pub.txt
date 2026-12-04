@@ -1,0 +1,6 @@
+[bigann_N1000000_m4_E64_pub] N=1000000 d=128 m=4 M=8 E=64 Tb=128
+[server] built in 38.9s  {'hnsw_build': 10.862581253051758, 'graph_import': 1.6271090507507324, 'flatten_tables': 19.81418800354004, 'server_total': 37.43977952003479}  U=267075 layers=8
+[accuracy] 1000 queries in 12.8s
+[accuracy] {'recall_secure_vs_float_gt': 0.8724, 'recall_secure_vs_quantized_gt': 0.8724, 'recall_exact_greedy_hnsw_vs_float_gt': 0.8715, 'recall_hnswlib_vs_quantized_gt': 1.0, 'frac_queries_recall1': 0.458, 'min_recall': 0.0, 'lsh_failure_rate': 0.7049, 'lsh_empty_rate': 0.0, 'bucket_cap_loss': 0.7218}
+[secure] 16 queries, wall 803.1s, identical to plain emulation: 16/16
+wrote results/bigann_N1000000_m4_E64_pub.json

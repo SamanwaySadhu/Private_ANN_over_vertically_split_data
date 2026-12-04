@@ -1,0 +1,1101 @@
+[
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=64,s=6,Tg=12",
+  "tag": "mnist_N60000_m4_E64_pub",
+  "path": "results/mnist_N60000_m4_E64_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 64,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=128,s=6,Tg=12",
+  "tag": "mnist_N60000_m4_E128_pub",
+  "path": "results/mnist_N60000_m4_E128_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "main",
+  "variant": "M=16,efc=200,E=128,s=6,Tg=12",
+  "tag": "mnist_N60000_m4_M16_efc200_s6_Tg12_E128_pub",
+  "path": "results/mnist_N60000_m4_M16_efc200_s6_Tg12_E128_pub.json",
+  "params": {
+   "M": 16,
+   "efc": 200,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "panther-reveal",
+  "variant": "u=16",
+  "tag": "panther_mnist_N60000_m4_u16",
+  "path": "panther/results/panther_mnist_N60000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9915,
+   "50": 0.988,
+   "100": 0.9813
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "panther-shared",
+  "variant": "u=16",
+  "tag": "panther_shared_mnist_N60000_m4_u16",
+  "path": "panther/results/panther_shared_mnist_N60000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9915,
+   "50": 0.988,
+   "100": 0.9813
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "panther-reveal",
+  "variant": "u=32",
+  "tag": "panther_mnist_N60000_m4_u32",
+  "path": "panther/results/panther_mnist_N60000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.999,
+   "50": 0.998,
+   "100": 0.9963
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "panther-shared",
+  "variant": "u=32",
+  "tag": "panther_shared_mnist_N60000_m4_u32",
+  "path": "panther/results/panther_shared_mnist_N60000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.999,
+   "50": 0.998,
+   "100": 0.9963
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "tiptoe-gc",
+  "variant": "C=61,dup=0.5,bits=4",
+  "tag": "tiptoe_mnist_N60000_m4_C61_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_mnist_N60000_m4_C61_dup0.5_b4.json",
+  "params": {
+   "C": 61,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.7835,
+   "50": 0.7492,
+   "100": 0.7147
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=61,dup=0.5,bits=4",
+  "tag": "tiptoempc_mnist_N60000_m4_C61_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_mnist_N60000_m4_C61_dup0.5_b4.json",
+  "params": {
+   "C": 61,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.7835,
+   "50": 0.7492,
+   "100": 0.7147
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "tiptoe-gc",
+  "variant": "C=30,dup=0.5,bits=4",
+  "tag": "tiptoe_mnist_N60000_m4_C30_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_mnist_N60000_m4_C30_dup0.5_b4.json",
+  "params": {
+   "C": 30,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.828,
+   "50": 0.8142,
+   "100": 0.7958
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=30,dup=0.5,bits=4",
+  "tag": "tiptoempc_mnist_N60000_m4_C30_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_mnist_N60000_m4_C30_dup0.5_b4.json",
+  "params": {
+   "C": 30,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.828,
+   "50": 0.8142,
+   "100": 0.7958
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "tiptoe-gc",
+  "variant": "C=122,dup=0.2,bits=4",
+  "tag": "tiptoe_mnist_N60000_m4_C122_dup0.2_b4",
+  "path": "tiptoe/results/tiptoe_mnist_N60000_m4_C122_dup0.2_b4.json",
+  "params": {
+   "C": 122,
+   "dup": 0.2,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.6516,
+   "50": 0.6116,
+   "100": 0.5655
+  }
+ },
+ {
+  "ds": "mnist",
+  "N": 60000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=122,dup=0.2,bits=4",
+  "tag": "tiptoempc_mnist_N60000_m4_C122_dup0.2_b4",
+  "path": "tiptoe/results/tiptoempc_mnist_N60000_m4_C122_dup0.2_b4.json",
+  "params": {
+   "C": 122,
+   "dup": 0.2,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.6516,
+   "50": 0.6116,
+   "100": 0.5655
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=64,s=6,Tg=12",
+  "tag": "bigann_N1000000_m4_E64_pub",
+  "path": "results/bigann_N1000000_m4_E64_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 64,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=128,s=6,Tg=12",
+  "tag": "bigann_N1000000_m4_E128_pub",
+  "path": "results/bigann_N1000000_m4_E128_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=16,efc=200,E=128,s=6,Tg=12",
+  "tag": "bigann_N1000000_m4_M16_efc200_s6_Tg12_E128_pub",
+  "path": "results/bigann_N1000000_m4_M16_efc200_s6_Tg12_E128_pub.json",
+  "params": {
+   "M": 16,
+   "efc": 200,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=16",
+  "tag": "panther_bigann_N1000000_m4_u16",
+  "path": "panther/results/panther_bigann_N1000000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9103,
+   "50": 0.8887,
+   "100": 0.8682
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=16",
+  "tag": "panther_shared_bigann_N1000000_m4_u16",
+  "path": "panther/results/panther_shared_bigann_N1000000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9103,
+   "50": 0.8887,
+   "100": 0.8682
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=32",
+  "tag": "panther_bigann_N1000000_m4_u32",
+  "path": "panther/results/panther_bigann_N1000000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.9668,
+   "50": 0.9539,
+   "100": 0.9426
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=32",
+  "tag": "panther_shared_bigann_N1000000_m4_u32",
+  "path": "panther/results/panther_shared_bigann_N1000000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.9668,
+   "50": 0.9539,
+   "100": 0.9426
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=48",
+  "tag": "panther_bigann_N1000000_m4_u48",
+  "path": "panther/results/panther_bigann_N1000000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.9829,
+   "50": 0.9756,
+   "100": 0.9688
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=48",
+  "tag": "panther_shared_bigann_N1000000_m4_u48",
+  "path": "panther/results/panther_shared_bigann_N1000000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.9829,
+   "50": 0.9756,
+   "100": 0.9688
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "tiptoe-gc",
+  "variant": "C=250,dup=0.5,bits=4",
+  "tag": "tiptoe_bigann_N1000000_m4_C250_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_bigann_N1000000_m4_C250_dup0.5_b4.json",
+  "params": {
+   "C": 250,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5002,
+   "50": 0.488,
+   "100": 0.4748
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=250,dup=0.5,bits=4",
+  "tag": "tiptoempc_bigann_N1000000_m4_C250_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_bigann_N1000000_m4_C250_dup0.5_b4.json",
+  "params": {
+   "C": 250,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5002,
+   "50": 0.488,
+   "100": 0.4748
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "tiptoe-gc",
+  "variant": "C=125,dup=0.5,bits=4",
+  "tag": "tiptoe_bigann_N1000000_m4_C125_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_bigann_N1000000_m4_C125_dup0.5_b4.json",
+  "params": {
+   "C": 125,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5437,
+   "50": 0.5396,
+   "100": 0.5293
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 1000000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=125,dup=0.5,bits=4",
+  "tag": "tiptoempc_bigann_N1000000_m4_C125_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_bigann_N1000000_m4_C125_dup0.5_b4.json",
+  "params": {
+   "C": 125,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5437,
+   "50": 0.5396,
+   "100": 0.5293
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=64,s=6,Tg=12",
+  "tag": "deep_N1000000_m4_E64_pub",
+  "path": "results/deep_N1000000_m4_E64_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 64,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=128,s=6,Tg=12",
+  "tag": "deep_N1000000_m4_E128_pub",
+  "path": "results/deep_N1000000_m4_E128_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=16,efc=200,E=128,s=6,Tg=12",
+  "tag": "deep_N1000000_m4_M16_efc200_s6_Tg12_E128_pub",
+  "path": "results/deep_N1000000_m4_M16_efc200_s6_Tg12_E128_pub.json",
+  "params": {
+   "M": 16,
+   "efc": 200,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=16",
+  "tag": "panther_deep_N1000000_m4_u16",
+  "path": "panther/results/panther_deep_N1000000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9183,
+   "50": 0.9125,
+   "100": 0.9008
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=16",
+  "tag": "panther_shared_deep_N1000000_m4_u16",
+  "path": "panther/results/panther_shared_deep_N1000000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9183,
+   "50": 0.9125,
+   "100": 0.9008
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=32",
+  "tag": "panther_deep_N1000000_m4_u32",
+  "path": "panther/results/panther_deep_N1000000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.9534,
+   "50": 0.954,
+   "100": 0.9501
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=32",
+  "tag": "panther_shared_deep_N1000000_m4_u32",
+  "path": "panther/results/panther_shared_deep_N1000000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.9534,
+   "50": 0.954,
+   "100": 0.9501
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=48",
+  "tag": "panther_deep_N1000000_m4_u48",
+  "path": "panther/results/panther_deep_N1000000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.965,
+   "50": 0.967,
+   "100": 0.9656
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=48",
+  "tag": "panther_shared_deep_N1000000_m4_u48",
+  "path": "panther/results/panther_shared_deep_N1000000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.965,
+   "50": 0.967,
+   "100": 0.9656
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "tiptoe-gc",
+  "variant": "C=250,dup=0.5,bits=6",
+  "tag": "tiptoe_deep_N1000000_m4_C250_dup0.5_b6",
+  "path": "tiptoe/results/tiptoe_deep_N1000000_m4_C250_dup0.5_b6.json",
+  "params": {
+   "C": 250,
+   "dup": 0.5,
+   "bits": 6
+  },
+  "ks": {
+   "20": 0.6177,
+   "50": 0.5951,
+   "100": 0.5732
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=250,dup=0.5,bits=6",
+  "tag": "tiptoempc_deep_N1000000_m4_C250_dup0.5_b6",
+  "path": "tiptoe/results/tiptoempc_deep_N1000000_m4_C250_dup0.5_b6.json",
+  "params": {
+   "C": 250,
+   "dup": 0.5,
+   "bits": 6
+  },
+  "ks": {
+   "20": 0.6177,
+   "50": 0.5951,
+   "100": 0.5732
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "tiptoe-gc",
+  "variant": "C=125,dup=0.5,bits=6",
+  "tag": "tiptoe_deep_N1000000_m4_C125_dup0.5_b6",
+  "path": "tiptoe/results/tiptoe_deep_N1000000_m4_C125_dup0.5_b6.json",
+  "params": {
+   "C": 125,
+   "dup": 0.5,
+   "bits": 6
+  },
+  "ks": {
+   "20": 0.6778,
+   "50": 0.6603,
+   "100": 0.6435
+  }
+ },
+ {
+  "ds": "deep",
+  "N": 1000000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=125,dup=0.5,bits=6",
+  "tag": "tiptoempc_deep_N1000000_m4_C125_dup0.5_b6",
+  "path": "tiptoe/results/tiptoempc_deep_N1000000_m4_C125_dup0.5_b6.json",
+  "params": {
+   "C": 125,
+   "dup": 0.5,
+   "bits": 6
+  },
+  "ks": {
+   "20": 0.6778,
+   "50": 0.6603,
+   "100": 0.6435
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=64,s=6,Tg=12",
+  "tag": "bigann_N100000_m4_E64_pub",
+  "path": "results/bigann_N100000_m4_E64_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 64,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=128,s=6,Tg=12",
+  "tag": "bigann_N100000_m4_E128_pub",
+  "path": "results/bigann_N100000_m4_E128_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "main",
+  "variant": "M=16,efc=200,E=128,s=6,Tg=12",
+  "tag": "bigann_N100000_m4_M16_efc200_s6_Tg12_E128_pub",
+  "path": "results/bigann_N100000_m4_M16_efc200_s6_Tg12_E128_pub.json",
+  "params": {
+   "M": 16,
+   "efc": 200,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "panther-reveal",
+  "variant": "u=16",
+  "tag": "panther_bigann_N100000_m4_u16",
+  "path": "panther/results/panther_bigann_N100000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.932,
+   "50": 0.9114,
+   "100": 0.8911
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "panther-shared",
+  "variant": "u=16",
+  "tag": "panther_shared_bigann_N100000_m4_u16",
+  "path": "panther/results/panther_shared_bigann_N100000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.932,
+   "50": 0.9114,
+   "100": 0.8911
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "panther-reveal",
+  "variant": "u=32",
+  "tag": "panther_bigann_N100000_m4_u32",
+  "path": "panther/results/panther_bigann_N100000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.9811,
+   "50": 0.9729,
+   "100": 0.9644
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "panther-shared",
+  "variant": "u=32",
+  "tag": "panther_shared_bigann_N100000_m4_u32",
+  "path": "panther/results/panther_shared_bigann_N100000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.9811,
+   "50": 0.9729,
+   "100": 0.9644
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "panther-reveal",
+  "variant": "u=48",
+  "tag": "panther_bigann_N100000_m4_u48",
+  "path": "panther/results/panther_bigann_N100000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.9933,
+   "50": 0.9894,
+   "100": 0.986
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "panther-shared",
+  "variant": "u=48",
+  "tag": "panther_shared_bigann_N100000_m4_u48",
+  "path": "panther/results/panther_shared_bigann_N100000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.9933,
+   "50": 0.9894,
+   "100": 0.986
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "tiptoe-gc",
+  "variant": "C=80,dup=0.5,bits=4",
+  "tag": "tiptoe_bigann_N100000_m4_C80_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_bigann_N100000_m4_C80_dup0.5_b4.json",
+  "params": {
+   "C": 80,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5605,
+   "50": 0.5421,
+   "100": 0.5198
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=80,dup=0.5,bits=4",
+  "tag": "tiptoempc_bigann_N100000_m4_C80_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_bigann_N100000_m4_C80_dup0.5_b4.json",
+  "params": {
+   "C": 80,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5605,
+   "50": 0.5421,
+   "100": 0.5198
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "tiptoe-gc",
+  "variant": "C=40,dup=0.5,bits=4",
+  "tag": "tiptoe_bigann_N100000_m4_C40_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_bigann_N100000_m4_C40_dup0.5_b4.json",
+  "params": {
+   "C": 40,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.6105,
+   "50": 0.6029,
+   "100": 0.5867
+  }
+ },
+ {
+  "ds": "bigann",
+  "N": 100000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=40,dup=0.5,bits=4",
+  "tag": "tiptoempc_bigann_N100000_m4_C40_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_bigann_N100000_m4_C40_dup0.5_b4.json",
+  "params": {
+   "C": 40,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.6105,
+   "50": 0.6029,
+   "100": 0.5867
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=8,efc=100,E=128,s=6,Tg=12",
+  "tag": "sift_N1000000_m4_E128_pub",
+  "path": "results/sift_N1000000_m4_E128_pub.json",
+  "params": {
+   "M": 8,
+   "efc": 100,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=16,efc=200,E=128,s=6,Tg=12",
+  "tag": "sift_N1000000_m4_M16_efc200_s6_Tg12_E128_pub",
+  "path": "results/sift_N1000000_m4_M16_efc200_s6_Tg12_E128_pub.json",
+  "params": {
+   "M": 16,
+   "efc": 200,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=16,efc=200,E=256,s=6,Tg=12",
+  "tag": "sift_N1000000_m4_M16_efc200_s6_Tg12_E256_pub",
+  "path": "results/sift_N1000000_m4_M16_efc200_s6_Tg12_E256_pub.json",
+  "params": {
+   "M": 16,
+   "efc": 200,
+   "E": 256,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=32,efc=400,E=128,s=6,Tg=12",
+  "tag": "sift_N1000000_m4_M32_efc400_s6_Tg12_E128_pub",
+  "path": "results/sift_N1000000_m4_M32_efc400_s6_Tg12_E128_pub.json",
+  "params": {
+   "M": 32,
+   "efc": 400,
+   "E": 128,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "main",
+  "variant": "M=32,efc=400,E=256,s=6,Tg=12",
+  "tag": "sift_N1000000_m4_M32_efc400_s6_Tg12_E256_pub",
+  "path": "results/sift_N1000000_m4_M32_efc400_s6_Tg12_E256_pub.json",
+  "params": {
+   "M": 32,
+   "efc": 400,
+   "E": 256,
+   "s": 6,
+   "Tg": 12
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=16",
+  "tag": "panther_sift_N1000000_m4_u16",
+  "path": "panther/results/panther_sift_N1000000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9146,
+   "50": 0.8945,
+   "100": 0.8774
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=16",
+  "tag": "panther_shared_sift_N1000000_m4_u16",
+  "path": "panther/results/panther_shared_sift_N1000000_m4_u16.json",
+  "params": {
+   "u": 16
+  },
+  "ks": {
+   "20": 0.9146,
+   "50": 0.8945,
+   "100": 0.8774
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=32",
+  "tag": "panther_sift_N1000000_m4_u32",
+  "path": "panther/results/panther_sift_N1000000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.971,
+   "50": 0.9642,
+   "100": 0.9556
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=32",
+  "tag": "panther_shared_sift_N1000000_m4_u32",
+  "path": "panther/results/panther_shared_sift_N1000000_m4_u32.json",
+  "params": {
+   "u": 32
+  },
+  "ks": {
+   "20": 0.971,
+   "50": 0.9642,
+   "100": 0.9556
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "panther-reveal",
+  "variant": "u=48",
+  "tag": "panther_sift_N1000000_m4_u48",
+  "path": "panther/results/panther_sift_N1000000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.9878,
+   "50": 0.984,
+   "100": 0.9797
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "panther-shared",
+  "variant": "u=48",
+  "tag": "panther_shared_sift_N1000000_m4_u48",
+  "path": "panther/results/panther_shared_sift_N1000000_m4_u48.json",
+  "params": {
+   "u": 48
+  },
+  "ks": {
+   "20": 0.9878,
+   "50": 0.984,
+   "100": 0.9797
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "tiptoe-gc",
+  "variant": "C=250,dup=0.5,bits=4",
+  "tag": "tiptoe_sift_N1000000_m4_C250_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_sift_N1000000_m4_C250_dup0.5_b4.json",
+  "params": {
+   "C": 250,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.4918,
+   "50": 0.4768,
+   "100": 0.4635
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=250,dup=0.5,bits=4",
+  "tag": "tiptoempc_sift_N1000000_m4_C250_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_sift_N1000000_m4_C250_dup0.5_b4.json",
+  "params": {
+   "C": 250,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.4918,
+   "50": 0.4768,
+   "100": 0.4635
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "tiptoe-gc",
+  "variant": "C=125,dup=0.5,bits=4",
+  "tag": "tiptoe_sift_N1000000_m4_C125_dup0.5_b4",
+  "path": "tiptoe/results/tiptoe_sift_N1000000_m4_C125_dup0.5_b4.json",
+  "params": {
+   "C": 125,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5479,
+   "50": 0.5387,
+   "100": 0.5312
+  }
+ },
+ {
+  "ds": "sift",
+  "N": 1000000,
+  "proto": "tiptoe-gmw",
+  "variant": "C=125,dup=0.5,bits=4",
+  "tag": "tiptoempc_sift_N1000000_m4_C125_dup0.5_b4",
+  "path": "tiptoe/results/tiptoempc_sift_N1000000_m4_C125_dup0.5_b4.json",
+  "params": {
+   "C": 125,
+   "dup": 0.5,
+   "bits": 4
+  },
+  "ks": {
+   "20": 0.5479,
+   "50": 0.5387,
+   "100": 0.5312
+  }
+ }
+]

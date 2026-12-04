@@ -1,0 +1,3 @@
+[panther_mnist_N60000_m4_u32] N=60000 d=784 parties=5 (server+4 clients) t=245 u=32 B=48 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 32, 'B': 48, 'kprime': 245, 'bucket_items': 27, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.5s
+[accuracy] 1000 queries in 3.9s recall@20 = 0.9990

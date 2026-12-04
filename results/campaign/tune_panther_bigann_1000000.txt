@@ -1,0 +1,18 @@
+[panther_bigann_N1000000_m4_u8] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=8 B=12 k'=800
+[server] {'t': 1000, 'mc': 1500, 'u': 8, 'B': 12, 'kprime': 800, 'bucket_items': 278, 'W': 132, 'mode': 'reveal', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 69.9s
+[accuracy] 1000 queries in 0.8s recall@10 = 0.8307
+[panther_bigann_N1000000_m4_u12] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=12 B=18 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 12, 'B': 18, 'kprime': 1000, 'bucket_items': 186, 'W': 132, 'mode': 'reveal', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 69.5s
+[accuracy] 1000 queries in 1.1s recall@10 = 0.8904
+[panther_bigann_N1000000_m4_u16] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=16 B=24 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 16, 'B': 24, 'kprime': 1000, 'bucket_items': 151, 'W': 132, 'mode': 'reveal', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 69.7s
+[accuracy] 1000 queries in 1.5s recall@10 = 0.9228
+[panther_bigann_N1000000_m4_u24] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=24 B=36 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 24, 'B': 36, 'kprime': 1000, 'bucket_items': 99, 'W': 132, 'mode': 'reveal', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 69.6s
+[accuracy] 1000 queries in 2.5s recall@10 = 0.9561
+[panther_bigann_N1000000_m4_u32] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=32 B=48 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 32, 'B': 48, 'kprime': 1000, 'bucket_items': 85, 'W': 132, 'mode': 'reveal', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 69.6s
+[accuracy] 1000 queries in 3.3s recall@10 = 0.9728
+[panther_bigann_N1000000_m4_u48] N=1000000 d=128 parties=5 (server+4 clients) t=1000 u=48 B=72 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 48, 'B': 72, 'kprime': 1000, 'bucket_items': 55, 'W': 132, 'mode': 'reveal', 'cluster_min': 756, 'cluster_max': 1500, 'moved': 23545, 'db_words': 198000000} build 68.7s
+[accuracy] 1000 queries in 4.7s recall@10 = 0.9855

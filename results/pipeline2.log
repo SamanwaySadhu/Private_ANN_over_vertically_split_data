@@ -1,0 +1,1 @@
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset gist --N 1000000 --nq 1000 --nperf 8 --m 4 --M 16 --efc 200 --E 256 --s 6 --Tg 12 --mode pub --threads '' --tag gist_N1000000_m4_M16_efc200_s6_Tg12_E256_pub

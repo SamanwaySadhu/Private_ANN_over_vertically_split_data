@@ -1,0 +1,3 @@
+[tiptoe_deep_N1000000_m4_b6] N=1000000 d=96 server + 4 clients, C=125 clusters, 6-bit embeddings, p=2^18
+[server] {'C': 125, 'mc': 18000, 'd': 96, 'bits': 6, 'lt': 18, 'limbs': 2, 'rows': 18000, 'id_rows': 54000, 'upload_dim': 12000, 'cluster_min': 3672, 'cluster_max': 18000, 'cluster_mean': 11925.072, 'stored': 1490634, 'moved': 0, 'dropped_dups': 9366, 'M_bytes': 216000000, 'Mid_bytes': 13500000} build 5.6s
+[accuracy] 1000 queries in 0.4s recall@100 = 0.6435

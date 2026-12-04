@@ -1,0 +1,18 @@
+[panther_deep_N1000000_m4_u8] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=8 B=12 k'=800
+[server] {'t': 1000, 'mc': 1500, 'u': 8, 'B': 12, 'kprime': 800, 'bucket_items': 278, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 57.9s
+[accuracy] 1000 queries in 0.7s recall@10 = 0.8587
+[panther_deep_N1000000_m4_u12] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=12 B=18 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 12, 'B': 18, 'kprime': 1000, 'bucket_items': 186, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 58.0s
+[accuracy] 1000 queries in 1.0s recall@10 = 0.9019
+[panther_deep_N1000000_m4_u16] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=16 B=24 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 16, 'B': 24, 'kprime': 1000, 'bucket_items': 151, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 57.6s
+[accuracy] 1000 queries in 1.2s recall@10 = 0.9220
+[panther_deep_N1000000_m4_u24] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=24 B=36 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 24, 'B': 36, 'kprime': 1000, 'bucket_items': 99, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 57.4s
+[accuracy] 1000 queries in 2.0s recall@10 = 0.9432
+[panther_deep_N1000000_m4_u32] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=32 B=48 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 32, 'B': 48, 'kprime': 1000, 'bucket_items': 85, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 57.4s
+[accuracy] 1000 queries in 2.6s recall@10 = 0.9542
+[panther_deep_N1000000_m4_u48] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=48 B=72 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 48, 'B': 72, 'kprime': 1000, 'bucket_items': 55, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 57.5s
+[accuracy] 1000 queries in 3.9s recall@10 = 0.9618

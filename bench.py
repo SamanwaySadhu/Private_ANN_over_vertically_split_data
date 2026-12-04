@@ -7,6 +7,7 @@ Stage 3  secure runs of nperf queries over additive shares (1 thread / worker, a
          per-primitive metering, per-party compute, loaded-machine server time
 Stage 4  single-query latency of the real server kernels with T threads."""
 import argparse
+import dataclasses
 import json
 import multiprocessing as mp
 import os
@@ -33,7 +34,12 @@ def _acc_worker(qi):
     srv, D = G["srv"], G["D"]
     q = D["Q"][qi]
     if G["mode"] in ("pub", "node"):
-        pres, st = (plain_protocol_node if G["mode"] == "node" else plain_protocol_pub)(srv, q)
+        prm0 = srv.prm
+        srv.prm = dataclasses.replace(prm0, k=min(prm0.E, 100))      # whole sorted beam (recall@k for k<=E); costs are those of k=prm0.k
+        try:
+            pres, st = (plain_protocol_node if G["mode"] == "node" else plain_protocol_pub)(srv, q)
+        finally:
+            srv.prm = prm0
         return qi, pres, srv.hnsw_search(q, srv.prm.E, srv.prm.k), {k: int(v) for k, v in st.items()}
     pres, trace, info = plain_protocol(srv, q)
     st = Counter()
@@ -98,7 +104,7 @@ def main():
     tag = a.tag or f"{a.dataset}_N{a.N}_m{a.m}_E{a.E}" + ({"mask": "_mask", "pub": "_pub", "node": "_node"}.get(a.mode, ""))
     out = {"args": vars(a), "tag": tag}
 
-    D = load(a.dataset, a.N, a.nq, a.k, a.seed)
+    D = load(a.dataset, a.N, a.nq, max(a.k, 100), a.seed)
     prm = Params(N=D["N"], d=D["d"], m=a.m, M=a.M, efc=a.efc, k=a.k, E=a.E, s=a.s, Tg=a.Tg, Tb=Tb,
                  rho=tuple(0.5 * 2 ** r for r in range(a.s)), seed=a.seed)
     print(f"[{tag}] N={D['N']} d={D['d']} m={a.m} M={a.M} E={a.E} Tb={Tb}", flush=True)
@@ -132,7 +138,9 @@ def main():
     with ctx.Pool(a.workers) as pool:
         accres = sorted(pool.map(_acc_worker, range(len(D["Q"])), chunksize=1))
     print(f"[accuracy] {len(accres)} queries in {time.time() - t0:.1f}s", flush=True)
-    rec = lambda res, gt: len(set(x - 1 for x in res) & set(gt.tolist())) / a.k
+    rec = lambda res, gt: len(set(x - 1 for x in res[:a.k]) & set(gt[:a.k].tolist())) / a.k
+    recK = lambda gtkey, k: float(np.mean([len(set(x - 1 for x in r[1][:k]) & set(D[gtkey][r[0]][:k].tolist())) / k for r in accres]))
+    rbk = {str(k): dict(float_gt=recK("gt_f", k), quant_gt=recK("gt_q", k)) for k in (1, 5, 10, 20, 50, 100) if k <= a.E}
     r_sec_f = [rec(r[1], D["gt_f"][r[0]]) for r in accres]
     r_sec_q = [rec(r[1], D["gt_q"][r[0]]) for r in accres]
     r_ex_f = [rec(r[2], D["gt_f"][r[0]]) for r in accres]
@@ -144,7 +152,7 @@ def main():
     for r in accres:
         agg.update(r[3])
     out["accuracy"] = dict(
-        k=a.k, nq=len(accres),
+        k=a.k, nq=len(accres), recall_by_k=rbk,
         recall_secure_vs_float_gt=float(np.mean(r_sec_f)), recall_secure_vs_quantized_gt=float(np.mean(r_sec_q)),
         recall_exact_greedy_hnsw_vs_float_gt=float(np.mean(r_ex_f)), recall_hnswlib_vs_quantized_gt=float(np.mean(r_lib_q)),
         frac_queries_recall1=float(np.mean(np.array(r_sec_f) == 1)), min_recall=float(min(r_sec_f)),
@@ -160,7 +168,7 @@ def main():
     with ctx.Pool(min(a.workers, nperf)) as pool:
         perf = sorted(pool.map(_perf_worker, range(nperf), chunksize=1))
     wall_all = time.time() - t0
-    same = sum(perf[i][1] == accres[perf[i][0]][1] for i in range(nperf))
+    same = sum(perf[i][1] == accres[perf[i][0]][1][:a.k] for i in range(nperf))
     print(f"[secure] {nperf} queries, wall {wall_all:.1f}s, identical to plain emulation: {same}/{nperf}", flush=True)
     out["secure"] = dict(nperf=nperf, wall_total=wall_all, identical=int(same), workers=min(a.workers, nperf),
                          meters=[p[3] for p in perf], wall=[p[2] for p in perf])

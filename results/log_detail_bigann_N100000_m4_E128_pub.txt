@@ -1,0 +1,3 @@
+T 8 done
+T 448 done
+wrote results/detail_bigann_N100000_m4_E128_pub.json

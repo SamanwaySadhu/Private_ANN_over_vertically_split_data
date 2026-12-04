@@ -1,0 +1,6 @@
+[sift_N1000000_m4_M32_efc400_s6_Tg12_E256_pub] N=1000000 d=128 m=4 M=32 E=256 Tb=512
+[server] built in 49.5s  {'hnsw_build': 15.136565446853638, 'graph_import': 1.86521315574646, 'flatten_tables': 23.873830795288086, 'server_total': 48.046470403671265}  U=63212 layers=5
+[accuracy] 1000 queries in 40.5s
+[accuracy] {'recall_secure_vs_float_gt': 0.9988, 'recall_secure_vs_quantized_gt': 0.9988, 'recall_exact_greedy_hnsw_vs_float_gt': 0.9988, 'recall_hnswlib_vs_quantized_gt': 1.0, 'frac_queries_recall1': 0.988, 'min_recall': 0.9, 'lsh_failure_rate': 0.6615, 'lsh_empty_rate': 0.0, 'bucket_cap_loss': 0.8638}
+[secure] 16 queries, wall 11801.6s, identical to plain emulation: 16/16
+wrote results/sift_N1000000_m4_M32_efc400_s6_Tg12_E256_pub.json

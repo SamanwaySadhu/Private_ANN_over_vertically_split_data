@@ -1,0 +1,4 @@
+[gist_N1000000_m4_M16_efc200_s6_Tg12_E256_pub] N=1000000 d=960 m=4 M=16 E=256 Tb=512
+[server] built in 120.5s  {'hnsw_build': 51.326295375823975, 'graph_import': 5.072969913482666, 'flatten_tables': 51.13437581062317, 'server_total': 112.48015236854553}  U=128586 layers=6
+[accuracy] 1000 queries in 36.9s
+[accuracy] {'recall_secure_vs_float_gt': 0.8923, 'recall_secure_vs_quantized_gt': 0.9258, 'recall_exact_greedy_hnsw_vs_float_gt': 0.8925, 'recall_hnswlib_vs_quantized_gt': 1.0, 'frac_queries_recall1': 0.334, 'min_recall': 0.1, 'lsh_failure_rate': 0.7289, 'lsh_empty_rate': 0.0, 'bucket_cap_loss': 0.7793}

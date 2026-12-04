@@ -1,0 +1,18 @@
+C=1000 dup=0.2 [tiptoe_bigann_N1000000_m4_b4] N=1000000 d=128 server + 4 clients, C=1000 clusters, 4-bit embeddings, p=2^17
+C=1000 dup=0.2 [accuracy] 1000 queries in 0.1s recall@10 = 0.3706
+C=1000 dup=0.2 [tiptoe_bigann_N1000000_m4_b6] N=1000000 d=128 server + 4 clients, C=1000 clusters, 6-bit embeddings, p=2^19
+C=1000 dup=0.5 [tiptoe_bigann_N1000000_m4_b4] N=1000000 d=128 server + 4 clients, C=1000 clusters, 4-bit embeddings, p=2^17
+C=1000 dup=0.5 [accuracy] 1000 queries in 0.1s recall@10 = 0.4085
+C=1000 dup=0.5 [tiptoe_bigann_N1000000_m4_b6] N=1000000 d=128 server + 4 clients, C=1000 clusters, 6-bit embeddings, p=2^19
+C=500 dup=0.2 [tiptoe_bigann_N1000000_m4_b4] N=1000000 d=128 server + 4 clients, C=500 clusters, 4-bit embeddings, p=2^17
+C=500 dup=0.2 [accuracy] 1000 queries in 0.1s recall@10 = 0.4030
+C=500 dup=0.2 [tiptoe_bigann_N1000000_m4_b6] N=1000000 d=128 server + 4 clients, C=500 clusters, 6-bit embeddings, p=2^19
+C=500 dup=0.5 [tiptoe_bigann_N1000000_m4_b4] N=1000000 d=128 server + 4 clients, C=500 clusters, 4-bit embeddings, p=2^17
+C=500 dup=0.5 [accuracy] 1000 queries in 0.1s recall@10 = 0.4498
+C=500 dup=0.5 [tiptoe_bigann_N1000000_m4_b6] N=1000000 d=128 server + 4 clients, C=500 clusters, 6-bit embeddings, p=2^19
+C=250 dup=0.2 [tiptoe_bigann_N1000000_m4_b4] N=1000000 d=128 server + 4 clients, C=250 clusters, 4-bit embeddings, p=2^17
+C=250 dup=0.2 [accuracy] 1000 queries in 0.2s recall@10 = 0.4641
+C=250 dup=0.2 [tiptoe_bigann_N1000000_m4_b6] N=1000000 d=128 server + 4 clients, C=250 clusters, 6-bit embeddings, p=2^19
+C=250 dup=0.5 [tiptoe_bigann_N1000000_m4_b4] N=1000000 d=128 server + 4 clients, C=250 clusters, 4-bit embeddings, p=2^17
+C=250 dup=0.5 [accuracy] 1000 queries in 0.2s recall@10 = 0.5062
+C=250 dup=0.5 [tiptoe_bigann_N1000000_m4_b6] N=1000000 d=128 server + 4 clients, C=250 clusters, 6-bit embeddings, p=2^19

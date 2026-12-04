@@ -1,0 +1,56 @@
+[panther_mnist_N60000_m4_u8] N=60000 d=784 parties=5 (server+4 clients) t=245 u=8 B=12 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 8, 'B': 12, 'kprime': 245, 'bucket_items': 70, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.4s
+[accuracy] 1000 queries in 0.9s recall@10 = 0.9747
+[panther_mnist_N60000_m4_u12] N=60000 d=784 parties=5 (server+4 clients) t=245 u=12 B=18 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 12, 'B': 18, 'kprime': 245, 'bucket_items': 53, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.4s
+[accuracy] 1000 queries in 1.3s recall@10 = 0.9884
+[panther_mnist_N60000_m4_u16] N=60000 d=784 parties=5 (server+4 clients) t=245 u=16 B=24 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 16, 'B': 24, 'kprime': 245, 'bucket_items': 45, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.4s
+[accuracy] 1000 queries in 2.0s recall@10 = 0.9932
+[panther_mnist_N60000_m4_u24] N=60000 d=784 parties=5 (server+4 clients) t=245 u=24 B=36 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 24, 'B': 36, 'kprime': 245, 'bucket_items': 28, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.4s
+[accuracy] 1000 queries in 2.8s recall@10 = 0.9976
+[panther_mnist_N60000_m4_u32] N=60000 d=784 parties=5 (server+4 clients) t=245 u=32 B=48 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 32, 'B': 48, 'kprime': 245, 'bucket_items': 27, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.5s
+[accuracy] 1000 queries in 3.8s recall@10 = 0.9992
+[panther_mnist_N60000_m4_u48] N=60000 d=784 parties=5 (server+4 clients) t=245 u=48 B=72 k'=245
+[server] {'t': 245, 'mc': 368, 'u': 48, 'B': 72, 'kprime': 245, 'bucket_items': 21, 'W': 788, 'mode': 'reveal', 'cluster_min': 95, 'cluster_max': 368, 'moved': 294, 'db_words': 71046080} build 4.5s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/ec2-user/miniconda3/envs/ann/lib/python3.15/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/home/ec2-user/miniconda3/envs/ann/lib/python3.15/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "/home/ec2-user/Private_ANN_over_vertically_split_data/panther/pbench.py", line 41, in _acc_worker
+    return qi, plain_search(G["srv"], G["D"]["Q"][qi], 1000 + qi)
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ec2-user/Private_ANN_over_vertically_split_data/panther/pproto.py", line 71, in plain_search
+    pos, failed = cuckoo_plan(srv, sel, rng)
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ec2-user/Private_ANN_over_vertically_split_data/panther/pproto.py", line 47, in cuckoo_plan
+    slot[b] = int(rng.choice(opts))
+                  ~~~~~~~~~~^^^^^^
+  File "numpy/random/_generator.pyx", line 874, in numpy.random._generator.Generator.choice
+ValueError: a cannot be empty unless no samples are taken
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ec2-user/Private_ANN_over_vertically_split_data/panther/pbench.py", line 120, in <module>
+    main()
+    ~~~~^^
+  File "/home/ec2-user/Private_ANN_over_vertically_split_data/panther/pbench.py", line 98, in main
+    accres = dict(pmap(_acc_worker, range(len(D["Q"])), a.workers, 4))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ec2-user/Private_ANN_over_vertically_split_data/panther/pbench.py", line 58, in pmap
+    return pool.map(fn, args, chunksize=chunk)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ec2-user/miniconda3/envs/ann/lib/python3.15/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ec2-user/miniconda3/envs/ann/lib/python3.15/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ValueError: a cannot be empty unless no samples are taken

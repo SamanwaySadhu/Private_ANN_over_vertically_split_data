@@ -1,0 +1,3 @@
+[panther_bigann_N100000_m4_u48] N=100000 d=128 parties=5 (server+4 clients) t=316 u=48 B=72 k'=316
+[server] {'t': 316, 'mc': 475, 'u': 48, 'B': 72, 'kprime': 316, 'bucket_items': 25, 'W': 132, 'mode': 'reveal', 'cluster_min': 190, 'cluster_max': 475, 'moved': 2128, 'db_words': 19813200} build 2.7s
+[accuracy] 1000 queries in 1.4s recall@100 = 0.9860

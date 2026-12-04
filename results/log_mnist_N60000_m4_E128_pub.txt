@@ -1,0 +1,6 @@
+[mnist_N60000_m4_E128_pub] N=60000 d=784 m=4 M=8 E=128 Tb=256
+[server] built in 6.5s  {'hnsw_build': 1.080660343170166, 'graph_import': 0.27360987663269043, 'flatten_tables': 4.5309178829193115, 'server_total': 6.055210828781128}  U=15899 layers=6
+[accuracy] 1000 queries in 4.1s
+[accuracy] {'recall_secure_vs_float_gt': 0.9971, 'recall_secure_vs_quantized_gt': 0.9971, 'recall_exact_greedy_hnsw_vs_float_gt': 0.9971, 'recall_hnswlib_vs_quantized_gt': 1.0, 'frac_queries_recall1': 0.978, 'min_recall': 0.6, 'lsh_failure_rate': 0.6672, 'lsh_empty_rate': 0.0, 'bucket_cap_loss': 0.6972}
+[secure] 32 queries, wall 110.1s, identical to plain emulation: 32/32
+wrote results/mnist_N60000_m4_E128_pub.json

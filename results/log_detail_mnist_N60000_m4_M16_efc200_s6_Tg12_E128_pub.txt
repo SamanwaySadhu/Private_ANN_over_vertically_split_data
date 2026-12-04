@@ -1,0 +1,3 @@
+T 8 done
+T 448 done
+wrote results/detail_mnist_N60000_m4_M16_efc200_s6_Tg12_E128_pub.json

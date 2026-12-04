@@ -1,0 +1,5 @@
+[panther_deep_N1000000_m4_u16] N=1000000 d=96 parties=5 (server+4 clients) t=1000 u=16 B=24 k'=1000
+[server] {'t': 1000, 'mc': 1500, 'u': 16, 'B': 24, 'kprime': 1000, 'bucket_items': 151, 'W': 100, 'mode': 'reveal', 'cluster_min': 503, 'cluster_max': 1500, 'moved': 25801, 'db_words': 150000000} build 67.2s
+[accuracy] 1000 queries in 1.4s recall@10 = 0.9220
+[secure] 8 queries, wall 0.3s, identical to plain emulation: 8/8
+wrote panther/results/panther_deep_N1000000_m4_u16.json

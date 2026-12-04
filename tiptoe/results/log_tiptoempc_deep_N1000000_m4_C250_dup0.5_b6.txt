@@ -1,0 +1,5 @@
+[tiptoempc_deep_N1000000_m4_C250_dup0.5_b6] N=1000000 d=96 server + 4 clients, C=250 clusters, 6-bit embeddings, p=2^18
+[server] {'C': 250, 'mc': 9000, 'd': 96, 'bits': 6, 'lt': 18, 'limbs': 2, 'rows': 9000, 'id_rows': 27000, 'upload_dim': 24000, 'cluster_min': 1444, 'cluster_max': 9000, 'cluster_mean': 5893.128, 'stored': 1473282, 'moved': 859, 'dropped_dups': 26718, 'M_bytes': 216000000, 'Mid_bytes': 13500000} build 7.4s
+[accuracy] 1000 queries in 0.2s recall@10 = 0.6301
+[secure] 8 queries, wall 0.7s, identical to plain emulation: 8/8
+wrote tiptoe/results/tiptoempc_deep_N1000000_m4_C250_dup0.5_b6.json

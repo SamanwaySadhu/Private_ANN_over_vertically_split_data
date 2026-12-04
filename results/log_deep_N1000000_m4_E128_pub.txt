@@ -1,0 +1,6 @@
+[deep_N1000000_m4_E128_pub] N=1000000 d=96 m=4 M=8 E=128 Tb=256
+[server] built in 36.6s  {'hnsw_build': 10.548178434371948, 'graph_import': 1.5682239532470703, 'flatten_tables': 17.885096549987793, 'server_total': 35.36035919189453}  U=267072 layers=8
+[accuracy] 1000 queries in 10.8s
+[accuracy] {'recall_secure_vs_float_gt': 0.9184, 'recall_secure_vs_quantized_gt': 0.9382, 'recall_exact_greedy_hnsw_vs_float_gt': 0.9165, 'recall_hnswlib_vs_quantized_gt': 1.0, 'frac_queries_recall1': 0.484, 'min_recall': 0.3, 'lsh_failure_rate': 0.7424, 'lsh_empty_rate': 0.0, 'bucket_cap_loss': 0.7025}
+[secure] 16 queries, wall 1390.6s, identical to plain emulation: 16/16
+wrote results/deep_N1000000_m4_E128_pub.json

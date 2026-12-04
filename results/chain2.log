@@ -1,0 +1,191 @@
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset bigann --N 1000000 --nq 1000 --nperf 16 --m 4 --M 8 --efc 100 --E 64 --s 6 --Tg 12 --mode pub --threads '' --tag bigann_N1000000_m4_E64_pub
+[done] rc=0 883s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py bigann_N1000000_m4_E64_pub
+[done] rc=0 9s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py bigann_N1000000_m4_E64_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset bigann --N 1000000 --nq 1000 --nperf 16 --m 4 --M 8 --efc 100 --E 128 --s 6 --Tg 12 --mode pub --threads '' --tag bigann_N1000000_m4_E128_pub
+[done] rc=0 1670s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py bigann_N1000000_m4_E128_pub
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py bigann_N1000000_m4_E128_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset bigann --N 1000000 --nq 1000 --nperf 16 --m 4 --M 16 --efc 200 --E 128 --s 6 --Tg 12 --mode pub --threads '' --tag bigann_N1000000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 3117s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py bigann_N1000000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 11s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py bigann_N1000000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --u 16 --nq 1000 --nperf 8 --mode reveal --tag panther_bigann_N1000000_m4_u16
+[done] rc=0 91s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 16
+[done] rc=0 92s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 16
+[done] rc=0 92s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 16
+[done] rc=0 91s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --u 16 --nq 1000 --nperf 8 --mode shared --tag panther_shared_bigann_N1000000_m4_u16
+[done] rc=0 91s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 16
+[done] rc=0 91s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 16
+[done] rc=0 92s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 16
+[done] rc=0 92s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --u 32 --nq 1000 --nperf 8 --mode reveal --tag panther_bigann_N1000000_m4_u32
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 32
+[done] rc=0 93s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 32
+[done] rc=0 93s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 32
+[done] rc=0 93s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --u 32 --nq 1000 --nperf 8 --mode shared --tag panther_shared_bigann_N1000000_m4_u32
+[done] rc=0 97s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 32
+[done] rc=0 93s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 32
+[done] rc=0 93s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 32
+[done] rc=0 110s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --u 48 --nq 1000 --nperf 8 --mode reveal --tag panther_bigann_N1000000_m4_u48
+[done] rc=0 97s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 48
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 48
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 48
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --u 48 --nq 1000 --nperf 8 --mode shared --tag panther_shared_bigann_N1000000_m4_u48
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 48
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 48
+[done] rc=0 95s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 48
+[done] rc=0 94s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --C 250 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gc --tag tiptoe_bigann_N1000000_m4_C250_dup0.5_b4
+[done] rc=0 29s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --C 250 --dup 0.5 --sweep_bits 4
+[done] rc=0 28s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --C 250 --dup 0.5 --sweep_bits 4
+[done] rc=0 28s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --C 250 --dup 0.5 --sweep_bits 4
+[done] rc=0 28s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --C 250 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_bigann_N1000000_m4_C250_dup0.5_b4
+[done] rc=0 29s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --C 250 --dup 0.5 --sweep_bits 4
+[done] rc=0 28s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --C 250 --dup 0.5 --sweep_bits 4
+[done] rc=0 28s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --C 250 --dup 0.5 --sweep_bits 4
+[done] rc=0 28s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --C 125 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gc --tag tiptoe_bigann_N1000000_m4_C125_dup0.5_b4
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --C 125 --dup 0.5 --sweep_bits 4
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --C 125 --dup 0.5 --sweep_bits 4
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --C 125 --dup 0.5 --sweep_bits 4
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --C 125 --dup 0.5 --bits 4 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_bigann_N1000000_m4_C125_dup0.5_b4
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 20 --nq 1000 --C 125 --dup 0.5 --sweep_bits 4
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 50 --nq 1000 --C 125 --dup 0.5 --sweep_bits 4
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset bigann --N 1000000 --m 4 --k 100 --nq 1000 --C 125 --dup 0.5 --sweep_bits 4
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset deep --N 1000000 --nq 1000 --nperf 16 --m 4 --M 8 --efc 100 --E 128 --s 6 --Tg 12 --mode pub --threads '' --tag deep_N1000000_m4_E128_pub
+[done] rc=0 1462s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py deep_N1000000_m4_E128_pub
+[done] rc=0 8s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py deep_N1000000_m4_E128_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python bench.py --dataset deep --N 1000000 --nq 1000 --nperf 16 --m 4 --M 16 --efc 200 --E 128 --s 6 --Tg 12 --mode pub --threads '' --tag deep_N1000000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 2717s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python detail_bench.py deep_N1000000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 11s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python mask_model.py deep_N1000000_m4_M16_efc200_s6_Tg12_E128_pub
+[done] rc=0 0s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --u 16 --nq 1000 --nperf 8 --mode reveal --tag panther_deep_N1000000_m4_u16
+[done] rc=0 88s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 16
+[done] rc=0 78s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 16
+[done] rc=0 77s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 16
+[done] rc=0 77s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --u 16 --nq 1000 --nperf 8 --mode shared --tag panther_shared_deep_N1000000_m4_u16
+[done] rc=0 77s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 16
+[done] rc=0 77s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 16
+[done] rc=0 77s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 16
+[done] rc=0 77s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --u 32 --nq 1000 --nperf 8 --mode reveal --tag panther_deep_N1000000_m4_u32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 32
+[done] rc=0 80s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --u 32 --nq 1000 --nperf 8 --mode shared --tag panther_shared_deep_N1000000_m4_u32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 32
+[done] rc=0 79s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --u 48 --nq 1000 --nperf 8 --mode reveal --tag panther_deep_N1000000_m4_u48
+[done] rc=0 81s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 48
+[done] rc=0 80s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 48
+[done] rc=0 80s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 48
+[done] rc=0 80s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --u 48 --nq 1000 --nperf 8 --mode shared --tag panther_shared_deep_N1000000_m4_u48
+[done] rc=0 80s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --sweep_u 48
+[done] rc=0 80s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --sweep_u 48
+[done] rc=0 81s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python pbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --sweep_u 48
+[done] rc=0 81s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --C 250 --dup 0.5 --bits 6 --nq 1000 --nperf 8 --mode gc --tag tiptoe_deep_N1000000_m4_C250_dup0.5_b6
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --C 250 --dup 0.5 --sweep_bits 6
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --C 250 --dup 0.5 --sweep_bits 6
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --C 250 --dup 0.5 --sweep_bits 6
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --C 250 --dup 0.5 --bits 6 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_deep_N1000000_m4_C250_dup0.5_b6
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --C 250 --dup 0.5 --sweep_bits 6
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --C 250 --dup 0.5 --sweep_bits 6
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --C 250 --dup 0.5 --sweep_bits 6
+[done] rc=0 27s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --C 125 --dup 0.5 --bits 6 --nq 1000 --nperf 8 --mode gc --tag tiptoe_deep_N1000000_m4_C125_dup0.5_b6
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --C 125 --dup 0.5 --sweep_bits 6
+[done] rc=0 25s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --C 125 --dup 0.5 --sweep_bits 6
+[done] rc=0 25s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --C 125 --dup 0.5 --sweep_bits 6
+[done] rc=0 25s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --C 125 --dup 0.5 --bits 6 --nq 1000 --nperf 8 --mode gmw --tag tiptoempc_deep_N1000000_m4_C125_dup0.5_b6
+[done] rc=0 26s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 20 --nq 1000 --C 125 --dup 0.5 --sweep_bits 6
+[done] rc=0 25s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 50 --nq 1000 --C 125 --dup 0.5 --sweep_bits 6
+[done] rc=0 25s
+[run] /home/ec2-user/miniconda3/envs/ann/bin/python tbench.py --dataset deep --N 1000000 --m 4 --k 100 --nq 1000 --C 125 --dup 0.5 --sweep_bits 6
+[done] rc=0 25s
+CHAIN2_DONE
